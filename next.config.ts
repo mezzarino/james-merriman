@@ -37,7 +37,13 @@ const nextConfig = {
   },
 
   redirects: async () => {
-    return [];
+    return [
+      {
+        source: "/licensing",
+        destination: "/licencing",
+        permanent: true,
+      },
+    ];
   },
 };
 

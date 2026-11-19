@@ -192,12 +192,12 @@ const Page = async () => {
         {/* ✅ Gallery */}
         <AdvancedGallery initialPhotos={photos} />
 
-        {/* ✅ Licensing CTA */}
+        {/* ✅ Licencing CTA */}
         <section
           className="mt-16 p-10 bg-gray-100 rounded-xl text-center"
-          aria-labelledby="licensing-heading"
+          aria-labelledby="licencing-heading"
         >
-          <h2 id="licensing-heading" className="font-semibold">
+          <h2 id="licencing-heading" className="font-semibold">
             Licence My Photography
           </h2>
 

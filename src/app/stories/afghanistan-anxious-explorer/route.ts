@@ -119,8 +119,8 @@ export async function GET() {
           },
           "creditText": "James Merriman",
           "copyrightNotice": "© James Merriman",
-          "license": "https://www.jamesmerriman.co.uk/licensing",
-          "acquireLicensePage": "https://www.jamesmerriman.co.uk/licensing"
+          "license": "https://www.jamesmerriman.co.uk/licencing",
+          "acquireLicensePage": "https://www.jamesmerriman.co.uk/licencing"
         }
       ],
       "datePublished": "2026-05-19T09:00:00+00:00",

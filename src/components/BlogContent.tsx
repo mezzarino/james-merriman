@@ -239,7 +239,7 @@ export const BlogContent = ({
               </section>
             )}
 
-            {/* Licensing + share */}
+            {/* Licencing + share */}
             <div className="mt-12 border-t pt-6">
               <p className="text-sm text-muted-foreground">
                 Photographs accompanying this article are available for editorial and commercial
