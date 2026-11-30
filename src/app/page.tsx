@@ -519,8 +519,8 @@ export default async function Page(props: {
               className="underline underline-offset-4 hover:text-foreground"
               aria-label="Read I'm a currency collector, these notes are the best in Escape"
             >
-              I was interviewed by Australia&apos;s Escape magazine about my fascination with
-              global currencies and banknotes.
+              I was interviewed by Australia&apos;s Escape magazine about my fascination with global
+              currencies and banknotes.
             </a>{" "}
             <a
               href="https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/"
