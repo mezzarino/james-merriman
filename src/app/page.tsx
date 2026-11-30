@@ -510,28 +510,34 @@ export default async function Page(props: {
             </Link>
             .
           </p>
-          <p className="text-lg">
-            Recent recognition:{" "}
-            <a
-              href="https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-foreground"
-              aria-label="Read I'm a currency collector, these notes are the best in Escape"
-            >
-              I was interviewed by Australia&apos;s Escape magazine about my fascination with global
-              currencies and banknotes.
-            </a>{" "}
-            <a
-              href="https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-foreground"
-            >
-              I was also recently interviewed by Intrepid Times about travelling to 160+ countries
-              and the idea of Deep Travel.
-            </a>
-          </p>
+          <div className="text-lg">
+            <h2 className="mb-3 text-xl font-semibold">Recent interviews</h2>
+            <ul className="ml-5 list-disc space-y-2">
+              <li>
+                <a
+                  href="https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-foreground"
+                  aria-label="Read I'm a currency collector, these notes are the best in Escape"
+                >
+                  Interviewed by Australia&apos;s Escape magazine about my fascination with global
+                  currencies and banknotes.
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
+                  Interviewed by Intrepid Times about travelling to 160+ countries and the idea of
+                  Deep Travel.
+                </a>
+              </li>
+            </ul>
+          </div>
         </section>
 
         <h2 className="mt-12 mb-6 text-3xl px-4 font-semibold">Latest Travel Writing</h2>
