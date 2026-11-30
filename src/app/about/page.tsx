@@ -246,6 +246,27 @@ const Page = async () => {
                 subjectOf: [
                   {
                     "@type": "Article",
+                    headline: "I'm a currency collector, these notes are the best",
+                    url: "https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26",
+                    author: person,
+                    image: buildImageObject("/images/james-merriman.jpg", {
+                      baseUrl: config.baseUrl,
+                      width: 1200,
+                      height: 1600,
+                      name: "James Merriman",
+                      caption: "James Merriman",
+                      description: "Photo of James Merriman",
+                      licenseUrl: `${config.baseUrl}/licencing`,
+                      acquireLicensePage: `${config.baseUrl}/licencing`,
+                    }),
+                    publisher: {
+                      "@type": "Organization",
+                      name: "Escape",
+                      url: "https://escape.news.com.au/",
+                    },
+                  },
+                  {
+                    "@type": "Article",
                     headline:
                       "James Merriman Visited 160 Countries Before He Realized That Wasn't the Point of Travel",
                     url: "https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/",
@@ -448,6 +469,17 @@ const Page = async () => {
             </p>
 
             <ul>
+              <li>
+                <a
+                  href="https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Read I'm a currency collector, these notes are the best on Escape"
+                >
+                  I&apos;m a currency collector, these notes are the best
+                </a>{" "}
+                — <em>Escape</em> (2026)
+              </li>
               <li>
                 <a
                   href="https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/"

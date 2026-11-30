@@ -224,6 +224,27 @@ export default async function Page(props: {
         subjectOf: [
           {
             "@type": "Article",
+            headline: "I'm a currency collector, these notes are the best",
+            url: "https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26",
+            author: person,
+            image: buildImageObject("/images/james-merriman.jpg", {
+              baseUrl: config.baseUrl,
+              width: 1200,
+              height: 1600,
+              name: "James Merriman",
+              caption: "James Merriman",
+              description: "Photo of James Merriman",
+              licenseUrl: `${config.baseUrl}/licencing`,
+              acquireLicensePage: `${config.baseUrl}/licencing`,
+            }),
+            publisher: {
+              "@type": "Organization",
+              name: "Escape",
+              url: "https://escape.news.com.au/",
+            },
+          },
+          {
+            "@type": "Article",
             headline:
               "James Merriman Visited 160 Countries Before He Realized That Wasn't the Point of Travel",
             url: "https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/",
@@ -492,13 +513,23 @@ export default async function Page(props: {
           <p className="text-lg">
             Recent recognition:{" "}
             <a
+              href="https://escape.news.com.au/travel-advice/im-a-currency-collector-these-notes-are-the-best/image-gallery/e80061d353798441b17fb9fd7a117d26"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-foreground"
+              aria-label="Read I'm a currency collector, these notes are the best in Escape"
+            >
+              I was interviewed by Australia&apos;s Escape magazine about my fascination with
+              global currencies and banknotes.
+            </a>{" "}
+            <a
               href="https://intrepidtimes.com/2026/07/james-merriman-visited-160-countries-before-he-realized-that-wasnt-the-point-of-travel/"
               target="_blank"
               rel="noopener noreferrer"
               className="underline underline-offset-4 hover:text-foreground"
             >
-              I was recently interviewed by Intrepid Times about travelling to 160+ countries and
-              the idea of Deep Travel.
+              I was also recently interviewed by Intrepid Times about travelling to 160+ countries
+              and the idea of Deep Travel.
             </a>
           </p>
         </section>
