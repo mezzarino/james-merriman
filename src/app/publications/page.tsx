@@ -868,7 +868,7 @@ const Page = async () => {
               </p>
 
               <p className="mt-3">
-                In Norway’s Sommar&oslash;, near Troms&oslash;, polar bear manager Dag Vongraven
+                In Norway’s Sommar&oslash;y, near Troms&oslash;, polar bear manager Dag Vongraven
                 swaps his daytime work for aurora hunting, sharing a remarkable night beneath a
                 fast-moving, three-dimensional Northern Lights display with first-time visitors.
               </p>
