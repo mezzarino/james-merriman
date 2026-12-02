@@ -521,8 +521,8 @@ export default async function Page(props: {
                   className="underline underline-offset-4 hover:text-foreground"
                   aria-label="Read I'm a currency collector, these notes are the best in Escape"
                 >
-                  Australia&apos;s Escape magazine about my fascination with global
-                  currencies and banknotes.
+                  Australia&apos;s Escape magazine about my fascination with global currencies and
+                  banknotes.
                 </a>
               </li>
               <li>
@@ -532,8 +532,7 @@ export default async function Page(props: {
                   rel="noopener noreferrer"
                   className="underline underline-offset-4 hover:text-foreground"
                 >
-                  Intrepid Times about travelling to 160+ countries and the idea of
-                  Deep Travel.
+                  Intrepid Times about travelling to 160+ countries and the idea of Deep Travel.
                 </a>
               </li>
             </ul>

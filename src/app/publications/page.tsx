@@ -70,6 +70,7 @@ const publications = [
   { id: "awakening-of-leptis-magna" },
   { id: "eating-my-way-around-nice" },
   { id: "my-tehran-beyond-the-headlines" },
+  { id: "chasing-the-aurora" },
   {
     id: "guardian-beach-bars",
     external: true,
@@ -162,6 +163,46 @@ const Page = async () => {
                     item: `${config.baseUrl}/publications`,
                   },
                 ],
+              },
+
+              // ✅ Article (easyJet Traveller Magazine - December 2026)
+              {
+                "@type": "Article",
+                "@id": `${config.baseUrl}/publications#chasing-the-aurora`,
+                headline: "Chasing the Aurora",
+                name: "Chasing the Aurora",
+
+                author: person,
+
+                image: featuredPublicationImage,
+
+                publisher: {
+                  "@type": "Organization",
+                  name: "easyJet Traveller Magazine",
+                  url: "https://www.ink-global.com/easyjet-traveller",
+                },
+                datePublished: "2026-12-02T00:00:00+00:00",
+                about: {
+                  "@type": "Place",
+                  name: "Tromso",
+                },
+                isPartOf: {
+                  "@type": "PublicationIssue",
+                  name: "easyJet Traveller Magazine – December 2026",
+                  isPartOf: {
+                    "@type": "Periodical",
+                    "@id": "https://wwweasyjet.com",
+                    name: "easyJet",
+                  },
+                },
+                mainEntityOfPage: {
+                  "@id": `${config.baseUrl}/publications#collectionpage`,
+                },
+                encoding: {
+                  "@type": "MediaObject",
+                  contentUrl: `${config.baseUrl}/publications/easyjet-traveller-december-2026.pdf`,
+                  encodingFormat: "application/pdf",
+                },
               },
 
               // ✅ Article (Globe Magazine - Autumn 2026)
@@ -818,6 +859,38 @@ const Page = async () => {
             </article>
 
             <h2 className="mt-12 text-2xl font-semibold">Magazine writing</h2>
+
+            <article className="mb-10">
+              <h3 className="text-xl font-semibold">Chasing the Aurora</h3>
+
+              <p className="text-sm text-gray-600 mt-1">
+                <em>easyJet Traveller Magazine</em> · December 2026 · Commissioned feature
+              </p>
+
+              <p className="mt-3">
+                In Norway’s Sommar&oslash;, near Troms&oslash;, polar bear manager Dag Vongraven
+                swaps his daytime work for aurora hunting, sharing a remarkable night beneath a
+                fast-moving, three-dimensional Northern Lights display with first-time visitors.
+              </p>
+
+              <p className="mt-3">
+                <a
+                  href="/publications/easyjet-traveller-december-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block"
+                  aria-label="Download PDF excerpt of Chasing the Aurora"
+                >
+                  Download PDF excerpt (Troms&oslash;)
+                </a>
+              </p>
+
+              <p className="text-xs text-gray-500 mt-2">
+                © Original publication and layout remain the copyright of{" "}
+                <em>easyJet Traveller Magazine</em>. The PDF excerpt is shared for portfolio
+                purposes. The blog version is an adapted author’s cut.
+              </p>
+            </article>
 
             <article className="mb-10">
               <h3 className="text-xl font-semibold">Warm pastry, cold rain and empty pews</h3>
