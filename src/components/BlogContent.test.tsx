@@ -87,9 +87,10 @@ describe("BlogContent", () => {
     expect(screen.getByText(/james merriman/i)).toBeInTheDocument();
   });
 
-  it("renders transformed media and strips embedded synscribe copy", () => {
+  it("renders transformed media and strips embedded attribution copy", () => {
     const content = `
       <p><small><a href="https://example.synscribe.com">Synscribe promo</a></small></p>
+      <p align="center" style="text-align: center;"><small>Powered by Mole. <a target="_blank" href="https://www.agentmole.io/?utm_source=web&amp;utm_campaign=attribution&amp;utm_content=cmw16jgd500016zs2pwux7hu2">AI Agent for SEO &amp; GEO</a></small></p>
       <iframe src="https://www.youtube.com/embed/abc123" title="Embedded video"></iframe>
       <img src="/images/demo.jpg" alt="Demo image" />
     `;
@@ -99,6 +100,8 @@ describe("BlogContent", () => {
     );
 
     expect(screen.queryByText("Synscribe promo")).not.toBeInTheDocument();
+    expect(screen.queryByText(/Powered by Mole/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/AI Agent for SEO/i)).not.toBeInTheDocument();
 
     expect(screen.getByTitle("Embedded video")).toHaveAttribute(
       "src",

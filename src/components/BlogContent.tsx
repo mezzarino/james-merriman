@@ -90,10 +90,15 @@ export const BlogContent = ({
                 if (!isElement(child)) return false;
 
                 return (
-                  child.name === "small" &&
+                  (child.name === "small" || child.name === "a") &&
                   child.children?.some((sub) => {
                     if (!isElement(sub)) return false;
-                    return sub.name === "a" && sub.attribs?.href?.includes("synscribe.com");
+                    return (
+                      sub.name === "a" &&
+                      (sub.attribs?.href?.includes("synscribe.com") ||
+                        sub.attribs?.href?.includes("agentmole.io") ||
+                        sub.attribs?.href?.includes("agentmole"))
+                    );
                   })
                 );
               })
