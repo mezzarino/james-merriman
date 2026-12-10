@@ -6,7 +6,7 @@ import { submitToIndexNow } from "@/lib/indexnow";
 import { isWithinLast24Hours } from "@/lib/indexnowUtils";
 
 export async function POST(req: Request) {
-  const token = process.env.INDEXNOW_DEPLOY_TOKEN;
+  const token = process.env.INDEXNOW_DEPLOY_TOKEN?.trim();
   const auth = req.headers.get("authorization");
   const expectedAuth = token ? `Bearer ${token}` : null;
 

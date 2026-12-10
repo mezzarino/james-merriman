@@ -12,6 +12,15 @@ jobs:
     environment: production
     steps:
       - name: Submit IndexNow after deploy
+        env:
+          INDEXNOW_DEPLOY_TOKEN: ${{ secrets.INDEXNOW_DEPLOY_TOKEN }}
         run: |
-          curl -X POST https://www.jamesmerriman.co.uk/api/indexnow/deploy \
-            -H "Authorization: Bearer ${{ secrets.INDEXNOW_DEPLOY_TOKEN }}"
+          if [ -z "$INDEXNOW_DEPLOY_TOKEN" ]; then
+            echo "ERROR: GitHub secret INDEXNOW_DEPLOY_TOKEN is missing"
+            exit 1
+          fi
+
+          TOKEN="$(printf '%s' "$INDEXNOW_DEPLOY_TOKEN" | xargs)"
+          curl --fail-with-body --show-error --retry 3 --retry-delay 10 \
+            -X POST https://www.jamesmerriman.co.uk/api/indexnow/deploy \
+            -H "Authorization: Bearer $TOKEN"
