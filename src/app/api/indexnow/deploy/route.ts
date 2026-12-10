@@ -1,3 +1,4 @@
+import { timingSafeEqual } from "node:crypto";
 import { NextResponse } from "next/server";
 
 import { getIndexNowUrls } from "@/lib/getIndexNowUrls";
@@ -5,10 +6,25 @@ import { submitToIndexNow } from "@/lib/indexnow";
 import { isWithinLast24Hours } from "@/lib/indexnowUtils";
 
 export async function POST(req: Request) {
+  const token = process.env.INDEXNOW_DEPLOY_TOKEN;
   const auth = req.headers.get("authorization");
+  const expectedAuth = token ? `Bearer ${token}` : null;
 
-  if (auth !== `Bearer ${process.env.INDEXNOW_DEPLOY_TOKEN}`) {
-    return new Response("Unauthorized", { status: 401 });
+  const authorized =
+    Boolean(auth && expectedAuth) &&
+    auth!.length === expectedAuth!.length &&
+    timingSafeEqual(Buffer.from(auth!), Buffer.from(expectedAuth!));
+
+  if (!authorized) {
+    return NextResponse.json(
+      { error: "Unauthorized" },
+      {
+        status: 401,
+        headers: {
+          "Cache-Control": "private, no-store",
+        },
+      },
+    );
   }
 
   const url = new URL(req.url);
