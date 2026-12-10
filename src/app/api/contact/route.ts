@@ -1,3 +1,4 @@
+import { checkBotId } from "botid/server";
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
@@ -36,6 +37,14 @@ export async function POST(req: Request) {
 
   const submissionType = headers.get("x-submission-type");
   const isMCP = submissionType === "mcp-agent";
+
+  if (!isMCP) {
+    const verification = await checkBotId();
+
+    if (verification.isBot) {
+      return NextResponse.json({ error: "Access denied" }, { status: 403 });
+    }
+  }
 
   const timeToSubmit = typeof meta?.timeToSubmit === "number" ? meta.timeToSubmit : undefined;
   const isFast = timeToSubmit !== undefined && timeToSubmit < 1000;

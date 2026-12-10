@@ -4,10 +4,11 @@ const nextConfig = {
   partialPrefetching: true,
 
   images: {
-    formats: ["image/avif", "image/webp"],
-    deviceSizes: [320, 375, 384, 640, 768, 1024],
-    imageSizes: [320, 384, 480, 640],
-    qualities: [65, 70, 75], // ✅ Added to resolve Next.js browser warnings
+    formats: ["image/webp"],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+    imageSizes: [32, 48, 64, 96, 128, 256, 384],
+    qualities: [65, 70, 75],
+    minimumCacheTTL: 2678400, // 31 days
 
     remotePatterns: [
       {
@@ -30,6 +31,10 @@ const nextConfig = {
           {
             key: "Cross-Origin-Resource-Policy",
             value: "cross-origin",
+          },
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
           },
         ],
       },
