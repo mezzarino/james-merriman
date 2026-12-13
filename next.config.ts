@@ -5,10 +5,17 @@ const nextConfig = {
 
   images: {
     formats: ["image/webp"],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [32, 48, 64, 96, 128, 256, 384],
-    qualities: [65, 70, 75],
+    deviceSizes: [640, 750, 1080, 1920],
+    imageSizes: [48, 96, 128, 256, 384],
+    qualities: [70],
     minimumCacheTTL: 2678400, // 31 days
+
+    localPatterns: [
+      { pathname: "/images/**", search: "" },
+      { pathname: "/james-merriman-travel-writer-logo.png", search: "" },
+      { pathname: "/james-merriman-travel-writer-logo-grey.png", search: "" },
+      { pathname: "/james-merriman-travel-writer-placeholder.jpg", search: "" },
+    ],
 
     remotePatterns: [
       {
@@ -17,7 +24,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "*.cloudinary.com",
+        hostname: "res.cloudinary.com",
       },
     ],
   },
