@@ -1,11 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { CldImage as OriginalCldImage } from "next-cloudinary";
-
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const CldImage = OriginalCldImage as any;
-
+import { CldImage } from "next-cloudinary";
 import { useCallback, useEffect, useState } from "react";
 
 import { Photo } from "@/types/photo";
@@ -169,7 +165,7 @@ export const Lightbox = ({
                     publicId: "james-merriman-watermark",
                     width: "1.5",
                     crop: "scale",
-                    effects: [{ name: "opacity", value: 40 }],
+                    effects: [{ opacity: 40 }],
                     position: { gravity: "center" },
                   },
                 ]}

@@ -1,10 +1,6 @@
 "use client";
 
-import { CldImage as OriginalCldImage } from "next-cloudinary";
-
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const CldImage = OriginalCldImage as any;
-
+import { CldImage } from "next-cloudinary";
 import { useState } from "react";
 
 import { Photo } from "@/types/photo";
@@ -45,7 +41,7 @@ export const GalleryImage = ({ photo }: Props) => {
               publicId: "james-merriman-watermark",
               width: "1.5",
               crop: "scale",
-              effects: [{ name: "opacity", value: 40 }],
+              effects: [{ opacity: 40 }],
               position: { gravity: "center" },
             },
           ]}
