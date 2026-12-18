@@ -1,11 +1,25 @@
 "use client";
 
-import Link from "next/link";
+import Link, { useLinkStatus } from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { MAIN_NAV } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
+
+function LinkPendingIndicator() {
+  const { pending } = useLinkStatus();
+
+  return (
+    <span
+      aria-hidden="true"
+      className={cn(
+        "ml-2 inline-block size-1.5 shrink-0 rounded-full bg-current opacity-0 transition-opacity delay-150 duration-200 motion-reduce:transition-none",
+        pending && "opacity-60",
+      )}
+    />
+  );
+}
 
 export function PrimaryNav() {
   const pathname = usePathname();
@@ -155,6 +169,7 @@ export function PrimaryNav() {
                   )}
                 >
                   {item.label}
+                  <LinkPendingIndicator />
                 </Link>
               </li>
             );

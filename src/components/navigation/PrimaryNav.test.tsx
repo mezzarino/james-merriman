@@ -19,6 +19,19 @@ describe("PrimaryNav", () => {
     expect(activeLink).toHaveAttribute("aria-current", "page");
   });
 
+  it("reserves a hidden pending indicator for every desktop navigation link", () => {
+    render(<PrimaryNav />);
+
+    const desktopNav = screen.getByRole("navigation", { name: "Primary navigation" });
+    const links = within(desktopNav).getAllByRole("link");
+
+    for (const link of links) {
+      const indicator = link.querySelector('[aria-hidden="true"]');
+
+      expect(indicator).toHaveClass("size-1.5", "opacity-0", "delay-150");
+    }
+  });
+
   it("opens and closes the mobile navigation drawer using a native dialog", async () => {
     render(<PrimaryNav />);
 
