@@ -480,7 +480,7 @@ export default async function Page(props: {
       />
 
       <main className="container mx-auto max-w-6xl" id="main" tabIndex={-1}>
-        <section className="container mx-auto my-6 max-w-6xl px-4 prose">
+        <section className="container mx-auto my-6 prose max-w-6xl px-4">
           <p id="homepage-intro" className="text-lg">
             This site presents the writing and photographic work of award-winning British & Irish
             travel writer James Merriman. You can read{" "}
@@ -539,7 +539,7 @@ export default async function Page(props: {
           </div>
         </section>
 
-        <h2 className="mt-12 mb-6 text-3xl px-4 font-semibold">Latest Travel Writing</h2>
+        <h2 className="mt-12 mb-6 px-4 text-3xl font-semibold">Latest Travel Writing</h2>
         <HomepageFilterBar />
         <BlogPostList posts={result.posts} />
 
@@ -548,11 +548,11 @@ export default async function Page(props: {
         <section className="prose max-w-full px-4">
           <h2 className="pt-6">Travel Writing and Cultural History</h2>
 
-          <blockquote className="border-l-2 pl-4 my-6">
+          <blockquote className="my-6 border-l-2 pl-4">
             <p className="italic">
               In such a precarious journey every incident becomes important. Merriman did well.
             </p>
-            <footer className="mt-2 text-sm not-italic text-muted-foreground">
+            <footer className="mt-2 text-sm text-muted-foreground not-italic">
               — Colin Thubron, Author
             </footer>
           </blockquote>

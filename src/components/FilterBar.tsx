@@ -123,7 +123,7 @@ export const FilterBar = ({ className, active }: BlogNavigationBarProps) => {
             onKeyUp={onHandleKey}
           />
           <button onClick={clearSearch} aria-label="Clear search" className="p-1">
-            <X className="h-5 w-5" />
+            <X className="size-5" />
           </button>
         </div>
       ) : (
@@ -131,19 +131,19 @@ export const FilterBar = ({ className, active }: BlogNavigationBarProps) => {
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           {/* CATEGORY TABS */}
           <div className="relative">
-            <div className="pointer-events-none absolute left-0 top-0 h-full w-6 bg-linear-to-r from-white to-transparent sm:hidden" />
-            <div className="pointer-events-none absolute right-0 top-0 h-full w-6 bg-linear-to-l from-white to-transparent sm:hidden" />
+            <div className="pointer-events-none absolute top-0 left-0 h-full w-6 bg-linear-to-r from-white to-transparent sm:hidden" />
+            <div className="pointer-events-none absolute top-0 right-0 h-full w-6 bg-linear-to-l from-white to-transparent sm:hidden" />
 
             <div
               role="tablist"
               aria-label="Blog categories"
               className="
-                flex gap-2 overflow-x-auto py-1 pr-6
-                whitespace-nowrap snap-x snap-mandatory
+                flex snap-x snap-mandatory scrollbar-none gap-2
+                overflow-x-auto py-1 pr-6
+                whitespace-nowrap
                 [-ms-overflow-style:none]
-                scrollbar-none
-                [&::-webkit-scrollbar]:hidden
-                sm:overflow-visible sm:pr-0
+                sm:overflow-visible
+                sm:pr-0 [&::-webkit-scrollbar]:hidden
               "
             >
               {categories.map((category, index) => {
@@ -184,7 +184,7 @@ export const FilterBar = ({ className, active }: BlogNavigationBarProps) => {
               aria-label="Search posts"
               className="rounded-md p-2 hover:bg-gray-100"
             >
-              <Search aria-hidden="true" className="h-5 w-5" />
+              <Search aria-hidden="true" className="size-5" />
             </button>
           </div>
         </div>

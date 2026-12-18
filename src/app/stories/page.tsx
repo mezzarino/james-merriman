@@ -124,11 +124,11 @@ export default function StoriesPage() {
       />
 
       {/* ✅ UI */}
-      <main className="min-h-screen bg-linear-to-r from-blue-900 to-gray-900 text-white p-8">
+      <main className="min-h-screen bg-linear-to-r from-blue-900 to-gray-900 p-8 text-white">
         {/* Header */}
-        <header className="max-w-3xl mb-12">
-          <h1 className="text-2xl sm:text-3xl font-semibold mb-3">Visual Travel Stories</h1>
-          <p className="text-white/80 text-base sm:text-lg">
+        <header className="mb-12 max-w-3xl">
+          <h1 className="mb-3 text-2xl font-semibold sm:text-3xl">Visual Travel Stories</h1>
+          <p className="text-base text-white/80 sm:text-lg">
             Documentary-style visual narratives from remote and complex destinations, captured by
             travel writer James Merriman.
           </p>
@@ -137,11 +137,11 @@ export default function StoriesPage() {
         {/* Stories grid */}
         <section
           aria-label="Stories"
-          className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
+          className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
         >
           {stories.map((story) => (
             <a key={story.slug} href={`/${story.slug}`} className="group focus:outline-none">
-              <article className="relative rounded-lg overflow-hidden bg-black/40 backdrop-blur-sm transition transform group-hover:-translate-y-1 group-hover:shadow-2xl focus-visible:ring-2 focus-visible:ring-white/70">
+              <article className="relative transform overflow-hidden rounded-lg bg-black/40 backdrop-blur-sm transition group-hover:-translate-y-1 group-hover:shadow-2xl focus-visible:ring-2 focus-visible:ring-white/70">
                 {/* Image */}
                 <div
                   className="aspect-9/16 bg-cover bg-center"
@@ -153,11 +153,11 @@ export default function StoriesPage() {
 
                 {/* Text overlay */}
                 <div className="absolute inset-x-0 bottom-0 p-4">
-                  <h2 className="text-sm font-semibold leading-tight mb-1">{story.title}</h2>
-                  <p className="text-xs text-white/80 mb-2">{story.subtitle}</p>
+                  <h2 className="mb-1 text-sm leading-tight font-semibold">{story.title}</h2>
+                  <p className="mb-2 text-xs text-white/80">{story.subtitle}</p>
 
                   {/* ✅ Micro‑CTA */}
-                  <span className="text-xs text-white/60 group-hover:text-white transition">
+                  <span className="text-xs text-white/60 transition group-hover:text-white">
                     View story →
                   </span>
                 </div>

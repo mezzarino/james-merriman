@@ -201,7 +201,7 @@ export function ContactForm() {
     <form
       noValidate
       onSubmit={handleSubmit}
-      className="space-y-4 max-w-xl"
+      className="max-w-xl space-y-4"
       {...({
         toolname: "send_contact_enquiry",
         tooldescription: "Send a contact enquiry including name, email and message",
@@ -225,7 +225,7 @@ export function ContactForm() {
           className="rounded border border-red-600 bg-red-50 p-4 text-red-700"
         >
           <p className="font-medium">Please fix the following errors:</p>
-          <ul className="list-disc list-inside">
+          <ul className="list-inside list-disc">
             {Object.values(errors).map((error, i) => (
               <li key={i}>{error}</li>
             ))}
@@ -342,17 +342,17 @@ export function ContactForm() {
         type="submit"
         disabled={loading}
         className="
-          mt-2 inline-flex items-center justify-center rounded
-          bg-gray-200 px-6 py-3 text-sm font-medium
-          text-black hover:bg-black hover:text-white
-          transition motion-reduce:transition-none
-          disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed
+          mt-2 inline-flex cursor-pointer items-center justify-center
+          rounded bg-gray-200 px-6 py-3 text-sm
+          font-medium text-black transition
+          hover:bg-black hover:text-white
+          disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none
         "
       >
         {loading ? "Sending…" : "Send message"}
       </button>
 
-      <p className="text-sm text-gray-500 mt-4">
+      <p className="mt-4 text-sm text-gray-500">
         <strong>Privacy notice</strong>
         <br />
         By submitting this form you consent to James Merriman using your information to respond to

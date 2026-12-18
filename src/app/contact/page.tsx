@@ -131,9 +131,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         <div className="flex flex-col lg:flex-row">
-          <div className="w-full lg:w-2/3 prose prose-lg max-w-none wrap-break-word blog-content">
+          <div className="blog-content prose prose-lg w-full max-w-none wrap-break-word lg:w-2/3">
             <p>
               If you are looking for more background on my documentary work, you can read{" "}
               <Link href="/about">my biography</Link>, or view{" "}
@@ -145,7 +145,7 @@ const Page = async () => {
             <p>Please get in touch using the contact form below.</p>
             <ContactForm />
           </div>
-          <div className="w-full lg:w-1/3 pt-8 lg:pt-0 lg:pl-8">
+          <div className="w-full pt-8 lg:w-1/3 lg:pt-0 lg:pl-8">
             <FigureImage
               src="/images/james-merriman-norway.jpg"
               alt="James Merriman in a Norwegian winter"

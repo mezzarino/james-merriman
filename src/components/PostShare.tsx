@@ -77,31 +77,30 @@ export function PostShare({ url }: PostShareProps) {
   }
 
   return (
-    <div className="not-prose flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-2">
-      <span className="text-sm font-medium text-center sm:text-left">
+    <div className="not-prose flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-2">
+      <span className="text-center text-sm font-medium sm:text-left">
         Enjoyed this article? Share it:
       </span>
 
       {/* ✅ Semantic list, styling preserved */}
-      <ul className="flex flex-wrap justify-center sm:justify-start gap-3 sm:gap-2">
+      <ul className="flex flex-wrap justify-center gap-3 sm:justify-start sm:gap-2">
         {canNativeShare && (
           <li>
             <button
               onClick={handleNativeShare}
               aria-label="Share this article"
               className="
-                p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-                rounded-full border border-gray-300 text-gray-600
-                hover:bg-black hover:text-white hover:border-black
-                transition
-                hover:scale-105 active:scale-95
-                motion-reduce:hover:scale-100
+                flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+                p-3 text-gray-600 transition hover:scale-105
+                hover:border-black hover:bg-black hover:text-white
+                active:scale-95
+                motion-reduce:transition-none motion-reduce:hover:scale-100
                 motion-reduce:active:scale-100
-                motion-reduce:transition-none
-                touch-manipulation
+                md:size-9
+                md:p-2
               "
             >
-              <FaShare aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+              <FaShare aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
             </button>
           </li>
         )}
@@ -114,18 +113,17 @@ export function PostShare({ url }: PostShareProps) {
             onClick={() => trackShare("facebook")}
             aria-label="Share this story on Facebook"
             className="
-              p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-              rounded-full border border-gray-300 text-gray-600
-              hover:bg-black hover:text-white hover:border-black
-              transition
-              hover:scale-105 active:scale-95
-              motion-reduce:hover:scale-100
+              flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+              p-3 text-gray-600 transition hover:scale-105
+              hover:border-black hover:bg-black hover:text-white
+              active:scale-95
+              motion-reduce:transition-none motion-reduce:hover:scale-100
               motion-reduce:active:scale-100
-              motion-reduce:transition-none
-              touch-manipulation
+              md:size-9
+              md:p-2
             "
           >
-            <FaFacebookF aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+            <FaFacebookF aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
           </a>
         </li>
 
@@ -137,18 +135,17 @@ export function PostShare({ url }: PostShareProps) {
             onClick={() => trackShare("linkedin")}
             aria-label="Share this story on LinkedIn"
             className="
-              p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-              rounded-full border border-gray-300 text-gray-600
-              hover:bg-black hover:text-white hover:border-black
-              transition
-              hover:scale-105 active:scale-95
-              motion-reduce:hover:scale-100
+              flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+              p-3 text-gray-600 transition hover:scale-105
+              hover:border-black hover:bg-black hover:text-white
+              active:scale-95
+              motion-reduce:transition-none motion-reduce:hover:scale-100
               motion-reduce:active:scale-100
-              motion-reduce:transition-none
-              touch-manipulation
+              md:size-9
+              md:p-2
             "
           >
-            <FaLinkedinIn aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+            <FaLinkedinIn aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
           </a>
         </li>
 
@@ -160,18 +157,17 @@ export function PostShare({ url }: PostShareProps) {
             onClick={() => trackShare("whatsapp")}
             aria-label="Share this story on WhatsApp"
             className="
-              p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-              rounded-full border border-gray-300 text-gray-600
-              hover:bg-black hover:text-white hover:border-black
-              transition
-              hover:scale-105 active:scale-95
-              motion-reduce:hover:scale-100
+              flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+              p-3 text-gray-600 transition hover:scale-105
+              hover:border-black hover:bg-black hover:text-white
+              active:scale-95
+              motion-reduce:transition-none motion-reduce:hover:scale-100
               motion-reduce:active:scale-100
-              motion-reduce:transition-none
-              touch-manipulation
+              md:size-9
+              md:p-2
             "
           >
-            <FaWhatsapp aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+            <FaWhatsapp aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
           </a>
         </li>
 
@@ -183,18 +179,17 @@ export function PostShare({ url }: PostShareProps) {
             onClick={() => trackShare("x")}
             aria-label="Share this story on X"
             className="
-              p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-              rounded-full border border-gray-300 text-gray-600
-              hover:bg-black hover:text-white hover:border-black
-              transition
-              hover:scale-105 active:scale-95
-              motion-reduce:hover:scale-100
+              flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+              p-3 text-gray-600 transition hover:scale-105
+              hover:border-black hover:bg-black hover:text-white
+              active:scale-95
+              motion-reduce:transition-none motion-reduce:hover:scale-100
               motion-reduce:active:scale-100
-              motion-reduce:transition-none
-              touch-manipulation
+              md:size-9
+              md:p-2
             "
           >
-            <FaXTwitter aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+            <FaXTwitter aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
           </a>
         </li>
 
@@ -203,23 +198,22 @@ export function PostShare({ url }: PostShareProps) {
             onClick={handleCopy}
             aria-label="Copy link to clipboard"
             className="
-              p-3 md:p-2 md:w-9 md:h-9 shrink-0 flex items-center justify-center
-              rounded-full border border-gray-300 text-gray-600
-              hover:bg-black hover:text-white hover:border-black
-              transition
-              hover:scale-105 active:scale-95
-              motion-reduce:hover:scale-100
+              flex shrink-0 touch-manipulation items-center justify-center rounded-full border border-gray-300
+              p-3 text-gray-600 transition hover:scale-105
+              hover:border-black hover:bg-black hover:text-white
+              active:scale-95
+              motion-reduce:transition-none motion-reduce:hover:scale-100
               motion-reduce:active:scale-100
-              motion-reduce:transition-none
-              touch-manipulation
+              md:size-9
+              md:p-2
             "
           >
-            <FaRegCopy aria-hidden="true" focusable="false" className="w-5 h-5 sm:w-4 sm:h-4" />
+            <FaRegCopy aria-hidden="true" focusable="false" className="size-5 sm:size-4" />
           </button>
         </li>
       </ul>
 
-      <span aria-live="polite" className="text-xs text-gray-500 min-w-22.5">
+      <span aria-live="polite" className="min-w-22.5 text-xs text-gray-500">
         {copied ? "Link copied" : ""}
       </span>
     </div>

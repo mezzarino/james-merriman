@@ -39,7 +39,7 @@ export function CommentList({ comments, config, isLoading }: CommentListProps) {
 
   if (comments.length === 0) {
     return (
-      <div className="text-muted-foreground mt-8 text-center">
+      <div className="mt-8 text-center text-muted-foreground">
         No comments yet. Be the first to comment!
       </div>
     );
@@ -51,10 +51,10 @@ export function CommentList({ comments, config, isLoading }: CommentListProps) {
         <div key={comment.id} className="space-y-4">
           {comment.parent && (
             <div className="ml-8 border-l-2 pl-4">
-              <div className="text-muted-foreground mb-2 text-sm">
+              <div className="mb-2 text-sm text-muted-foreground">
                 In reply to {comment.parent.author}
               </div>
-              <div className="text-muted-foreground whitespace-pre-line text-sm">
+              <div className="text-sm whitespace-pre-line text-muted-foreground">
                 {comment.parent.content}
               </div>
             </div>
@@ -70,11 +70,11 @@ export function CommentList({ comments, config, isLoading }: CommentListProps) {
                   <span className="font-medium">{comment.author}</span>
                 )}
               </div>
-              <div className="text-muted-foreground text-sm">
+              <div className="text-sm text-muted-foreground">
                 {format(new Date(comment.createdAt), "PPp")}
               </div>
             </div>
-            <div className="mt-2 whitespace-pre-line text-sm">{comment.content}</div>
+            <div className="mt-2 text-sm whitespace-pre-line">{comment.content}</div>
           </div>
         </div>
       ))}

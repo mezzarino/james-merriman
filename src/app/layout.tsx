@@ -94,7 +94,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <link rel="alternate" type="application/feed+json" title="JSON Feed" href="/feed.json" />
       </head>
 
-      <body className={`${fontSans.variable} antialiased font-sans`}>
+      <body className={`${fontSans.variable} font-sans antialiased`}>
         <Providers>
           <ConsentProvider>
             <LayoutWrapper isStories={isStories}>{children}</LayoutWrapper>

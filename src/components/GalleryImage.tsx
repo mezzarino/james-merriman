@@ -19,7 +19,7 @@ export const GalleryImage = ({ photo }: Props) => {
         style={{ aspectRatio: `${photo.width} / ${photo.height}` }}
       >
         {!loaded && (
-          <div className="absolute inset-0 bg-gray-200 animate-pulse motion-reduce:animate-none" />
+          <div className="absolute inset-0 animate-pulse bg-gray-200 motion-reduce:animate-none" />
         )}
 
         <CldImage
@@ -45,7 +45,7 @@ export const GalleryImage = ({ photo }: Props) => {
               position: { gravity: "center" },
             },
           ]}
-          className={`w-full h-auto object-cover transition-opacity duration-300 ${
+          className={`h-auto w-full object-cover transition-opacity duration-300 ${
             loaded ? "opacity-100" : "opacity-0"
           }`}
         />

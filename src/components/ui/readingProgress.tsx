@@ -40,12 +40,12 @@ export default function ReadingProgress() {
   }, []);
 
   return (
-    <div aria-hidden="true" className="fixed top-0 left-0 z-50 h-0.5 w-full pointer-events-none">
+    <div aria-hidden="true" className="pointer-events-none fixed top-0 left-0 z-50 h-0.5 w-full">
       <div
         className={`
       h-full
-      bg-neutral-900 dark:bg-neutral-100
-      origin-left
+      origin-left bg-neutral-900
+      dark:bg-neutral-100
       ${reduceMotion ? "" : "transition-transform duration-150 ease-out"}
     `}
         style={{ transform: `scaleX(${progress / 100})` }}

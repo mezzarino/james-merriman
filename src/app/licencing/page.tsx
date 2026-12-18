@@ -139,9 +139,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         <div className="flex flex-col lg:flex-row">
-          <div className="w-full lg:w-2/3 prose prose-lg max-w-none wrap-break-word blog-content">
+          <div className="blog-content prose prose-lg w-full max-w-none wrap-break-word lg:w-2/3">
             <h2 className="mt-12 text-2xl font-semibold">Overview</h2>
             <p>
               All photographs published on this website are the original work of{" "}
@@ -208,7 +208,7 @@ const Page = async () => {
             </p>
             <p>I am happy to advise on suitability, context and rights for specific projects.</p>
           </div>
-          <div className="w-full lg:w-1/3 pt-8 lg:pt-0 lg:pl-8">
+          <div className="w-full pt-8 lg:w-1/3 lg:pt-0 lg:pl-8">
             <FigureImage
               src="/images/james-merriman.jpg"
               alt="James Merriman, British & Irish travel writer and photographer"

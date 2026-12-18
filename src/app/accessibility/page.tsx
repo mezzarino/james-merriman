@@ -104,9 +104,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         <div className="flex flex-col lg:flex-row">
-          <div className="w-full prose prose-lg max-w-none wrap-break-word blog-content">
+          <div className="blog-content prose prose-lg w-full max-w-none wrap-break-word">
             <p>
               <strong>Last updated:</strong> 6th May 2026
             </p>

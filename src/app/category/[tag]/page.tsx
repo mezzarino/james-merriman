@@ -192,9 +192,9 @@ export default async function Page(props: {
         ]}
       />
 
-      <main className="container mx-auto px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto max-w-6xl px-4" id="main" tabIndex={-1}>
         {/* Editorial intro for SEO */}
-        <p className="mx-auto max-w-4xl text-center text-lg my-8 prose">
+        <p className="mx-auto my-8 prose max-w-4xl text-center text-lg">
           These {capitalise(tag)}‑related travel stories explore how place, culture and everyday
           life intersect on the road — from landscapes and local encounters to the quieter moments
           that reveal a destination beyond its surface.

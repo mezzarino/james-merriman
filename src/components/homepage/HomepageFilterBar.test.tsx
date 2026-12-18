@@ -18,13 +18,12 @@ import { HomepageFilterBar } from "./HomepageFilterBar";
 describe("HomepageFilterBar", () => {
   it("renders the skeleton fallback while the filter bar is loading", () => {
     const { container } = render(<HomepageFilterBar />);
+    const skeleton = container.querySelector('[aria-hidden="true"]')?.parentElement;
 
-    expect(container.querySelector('div[class*="w-full px-4 lg:px-0 my-6"]')).toBeInTheDocument();
+    expect(skeleton).toHaveClass("my-6", "w-full", "px-4", "lg:px-0");
     expect(
       container.querySelectorAll('div[class*="h-11"][class*="w-24"][class*="rounded"]'),
     ).toHaveLength(6);
-    expect(
-      container.querySelector('div[class*="h-10"][class*="w-10"][class*="rounded-md"]'),
-    ).toBeInTheDocument();
+    expect(container.querySelector("div.size-10.rounded-md")).toBeInTheDocument();
   });
 });

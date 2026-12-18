@@ -43,7 +43,7 @@ export const AdvancedGallery = ({ initialPhotos }: { initialPhotos: Photo[] }) =
               setFilter(cat);
               setVisibleCount(15);
             }}
-            className={`px-4 py-2 rounded cursor-pointer ${
+            className={`cursor-pointer rounded px-4 py-2 ${
               filter === cat ? "bg-black text-white" : "bg-gray-200"
             }`}
           >
@@ -53,12 +53,12 @@ export const AdvancedGallery = ({ initialPhotos }: { initialPhotos: Photo[] }) =
       </div>
 
       {/* Masonry */}
-      <motion.ul className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+      <motion.ul className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
         <AnimatePresence>
           {visible.map((photo, i) => (
             <motion.li
               key={photo.public_id}
-              className="break-inside-avoid cursor-pointer"
+              className="cursor-pointer break-inside-avoid"
               onClick={() => setActiveIndex(i)}
             >
               <motion.div className="overflow-hidden rounded-lg">
@@ -71,10 +71,10 @@ export const AdvancedGallery = ({ initialPhotos }: { initialPhotos: Photo[] }) =
 
       {/* Load More */}
       {visibleCount < filtered.length && (
-        <div className="text-center mt-8">
+        <div className="mt-8 text-center">
           <button
             onClick={() => setVisibleCount((v) => v + 15)}
-            className="px-6 py-3 bg-black text-white rounded"
+            className="rounded bg-black px-6 py-3 text-white"
           >
             Load more
           </button>

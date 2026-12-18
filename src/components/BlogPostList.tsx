@@ -8,18 +8,18 @@ import { formatFullDate } from "@/lib/date";
 
 export const BlogPostList = ({ posts }: { posts: GetPostsResult["posts"] }) => {
   return (
-    <div className="grid grid-cols-1 gap-16 md:grid-cols-2 px-4">
+    <div className="grid grid-cols-1 gap-16 px-4 md:grid-cols-2">
       {posts.map((post, index) => (
         <LazyRender
           key={post.id}
           placeholder={
-            <div className="aspect-video rounded-lg bg-muted animate-pulse motion-reduce:animate-none" />
+            <div className="aspect-video animate-pulse rounded-lg bg-muted motion-reduce:animate-none" />
           }
         >
-          <article className="wrap-break-word group content-visibility-auto">
+          <article className="group content-visibility-auto wrap-break-word">
             {/* Featured image */}
             <Link href={`/post/${post.slug}`}>
-              <AspectRatio ratio={16 / 9} className="relative w-full rounded-lg overflow-hidden">
+              <AspectRatio ratio={16 / 9} className="relative w-full overflow-hidden rounded-lg">
                 {post.image ? (
                   <Image
                     alt={post.title}
@@ -51,16 +51,16 @@ export const BlogPostList = ({ posts }: { posts: GetPostsResult["posts"] }) => {
             </Link>
 
             {/* Post content */}
-            <div className="grid grid-cols-1 gap-3 mt-4">
-              <h3 className="font-sans font-semibold tracking-tighter text-primary text-2xl md:text-3xl">
+            <div className="mt-4 grid grid-cols-1 gap-3">
+              <h3 className="font-sans text-2xl font-semibold tracking-tighter text-primary md:text-3xl">
                 <Link href={`/post/${post.slug}`}>{post.title}</Link>
               </h3>
 
-              <div className="prose lg:prose-lg leading-relaxed md:text-lg line-clamp-4 text-muted-foreground">
+              <div className="prose line-clamp-4 leading-relaxed text-muted-foreground md:text-lg lg:prose-lg">
                 {post.description}
               </div>
 
-              <div className="flex items-center gap-2 mt-2">
+              <div className="mt-2 flex items-center gap-2">
                 <Image
                   src={post.author.image || "/placeholder-author.jpg"}
                   alt={post.author.name || "Author"}
@@ -69,7 +69,7 @@ export const BlogPostList = ({ posts }: { posts: GetPostsResult["posts"] }) => {
                   loading="lazy"
                   className="rounded-full object-cover"
                 />
-                <div className="font-medium text-sm md:text-base text-muted-foreground">
+                <div className="text-sm font-medium text-muted-foreground md:text-base">
                   {post.author.name || "Unknown author"} · Published on{" "}
                   {formatFullDate(post.publishedAt || post.createdAt)}
                 </div>

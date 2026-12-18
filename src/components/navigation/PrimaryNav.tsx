@@ -137,7 +137,7 @@ export function PrimaryNav() {
   return (
     <>
       {/* Desktop navigation */}
-      <nav aria-label="Primary navigation" className="hidden md:flex justify-center">
+      <nav aria-label="Primary navigation" className="hidden justify-center md:flex">
         <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium">
           {MAIN_NAV.map((item) => {
             const isActive = pathname === item.href;
@@ -148,7 +148,7 @@ export function PrimaryNav() {
                   href={item.href}
                   aria-current={isActive ? "page" : undefined}
                   className={cn(
-                    "transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900",
+                    "transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 focus-visible:outline-hidden",
                     isActive
                       ? "text-white underline underline-offset-4"
                       : "text-white/85 hover:text-white",
@@ -172,7 +172,7 @@ export function PrimaryNav() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen(true)}
-          className="mt-4 rounded-md border border-white/30 px-4 py-2 text-sm font-medium text-white hover:bg-white/10 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
+          className="mt-4 rounded-md border border-white/30 px-4 py-2 text-sm font-medium text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 focus-visible:outline-hidden"
         >
           Menu
         </button>
@@ -188,7 +188,7 @@ export function PrimaryNav() {
         onTouchEnd={handleTouchEnd}
         className={cn(
           "m-0 h-full max-h-screen w-72 border-0 bg-gray-900 p-0 text-white shadow-lg",
-          "right-0 top-0 ml-auto md:hidden motion-reduce:transition-none",
+          "top-0 right-0 ml-auto motion-reduce:transition-none md:hidden",
           isClosing && "closing",
         )}
       >
@@ -204,7 +204,7 @@ export function PrimaryNav() {
             type="button"
             aria-label="Close navigation menu"
             onClick={closeNav}
-            className="text-sm text-white/70 hover:text-white focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
+            className="text-sm text-white/70 hover:text-white focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 focus-visible:outline-hidden"
           >
             Close
           </button>
@@ -223,7 +223,7 @@ export function PrimaryNav() {
                     onClick={closeNav}
                     className={cn(
                       "block text-sm font-medium transition-colors",
-                      "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900",
+                      "focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 focus-visible:outline-hidden",
                       isActive
                         ? "text-white underline underline-offset-4"
                         : "text-white/80 hover:text-white",

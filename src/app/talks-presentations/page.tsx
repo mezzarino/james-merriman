@@ -312,9 +312,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         <div className="flex flex-col lg:flex-row">
-          <div className="w-full lg:w-2/3 prose prose-lg max-w-none">
+          <div className="prose prose-lg w-full max-w-none lg:w-2/3">
             <p>
               I give talks and presentations to groups and organisations on travel, geography, and
               first‑hand experience in lesser‑known and complex regions. Presentations combine
@@ -356,7 +356,7 @@ const Page = async () => {
             </p>
           </div>
 
-          <div className="w-full lg:w-1/3 pt-8 lg:pt-0 lg:pl-8">
+          <div className="w-full pt-8 lg:w-1/3 lg:pt-0 lg:pl-8">
             <FigureImage
               src="/images/james-merriman-rgs-exeter.jpg"
               alt="James Merriman presenting to the Royal Geographical Society in Exeter"

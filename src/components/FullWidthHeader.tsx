@@ -31,7 +31,7 @@ export const FullWidthHeader: FunctionComponent<FullWidthHeaderProps> = ({
         <div className="container mx-auto max-w-6xl px-4 py-8 lg:py-10">
           <div className="mx-auto mb-3 flex justify-center">
             <Link href="/" aria-label="James Merriman home">
-              <div className="relative w-45 sm:w-55 lg:w-55 aspect-100/59">
+              <div className="relative aspect-100/59 w-45 sm:w-55 lg:w-55">
                 <Image
                   src="/james-merriman-travel-writer-logo.png"
                   alt="James Merriman"
@@ -44,7 +44,7 @@ export const FullWidthHeader: FunctionComponent<FullWidthHeaderProps> = ({
             </Link>
           </div>
 
-          <div className="prose mx-auto max-w-4xl text-center text-inherit">
+          <div className="mx-auto prose max-w-4xl text-center text-inherit">
             <h1 className="text-inherit lg:line-clamp-2">{title}</h1>
           </div>
 
@@ -75,7 +75,7 @@ export const FullWidthHeader: FunctionComponent<FullWidthHeaderProps> = ({
                   ) : (
                     <Link
                       href={crumb.href}
-                      className="hover:text-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2"
+                      className="hover:text-foreground focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2 focus-visible:outline-hidden"
                     >
                       {crumb.label}
                     </Link>

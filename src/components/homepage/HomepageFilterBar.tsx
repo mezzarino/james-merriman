@@ -7,7 +7,7 @@ const FilterBar = dynamic(() => import("../FilterBar").then((m) => m.FilterBar),
 
 function FilterBarSkeleton() {
   return (
-    <div className="w-full px-4 lg:px-0 my-6">
+    <div className="my-6 w-full px-4 lg:px-0">
       <div
         aria-hidden="true"
         className="
@@ -24,7 +24,7 @@ function FilterBarSkeleton() {
 
         {/* Search button placeholder */}
         <div className="flex justify-end sm:justify-start">
-          <div className="h-10 w-10 rounded-md bg-neutral-200 dark:bg-neutral-800" />
+          <div className="size-10 rounded-md bg-neutral-200 dark:bg-neutral-800" />
         </div>
       </div>
     </div>

@@ -136,15 +136,15 @@ export default async function Page() {
         ]}
       />
 
-      <div className="container mx-auto text-xl px-4 mb-10 max-w-6xl">
-        <div className="w-full max-w-full prose prose-lg wrap-break-word blog-content">
-          <p className="mx-auto max-w-4xl text-center text-lg mt-8">
+      <div className="container mx-auto mb-10 max-w-6xl px-4 text-xl">
+        <div className="blog-content prose prose-lg w-full max-w-full wrap-break-word">
+          <p className="mx-auto mt-8 max-w-4xl text-center text-lg">
             These categories organise long-form travel writing drawn from first-hand journeys across
             the UK, Europe and further afield. Themes range from walking and pilgrimage to food,
             culture and local history, reflecting a slow, place-focused approach to travel.
           </p>
 
-          <ul className="mt-4 flex flex-wrap gap-3 list-none p-0 justify-center">
+          <ul className="mt-4 flex list-none flex-wrap justify-center gap-3 p-0">
             {result.tags.map((tag) => {
               const label = tag.name
                 .split("-")

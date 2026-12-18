@@ -17,7 +17,7 @@ export function HomepagePagination({ pagination, query }: Props) {
   return (
     <PostPagination
       pagination={pagination}
-      className="mt-6 pb-6 border-b border-border/50"
+      className="mt-6 border-b border-border/50 pb-6"
       query={query}
     />
   );

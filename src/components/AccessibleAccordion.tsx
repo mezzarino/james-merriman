@@ -45,7 +45,7 @@ function AccordionItem({
   const panelId = `faq-panel-${index}`;
   const buttonId = `faq-button-${index}`;
   return (
-    <details open={open} className="bg-white/5 rounded-lg">
+    <details open={open} className="rounded-lg bg-white/5">
       <summary
         id={buttonId}
         aria-controls={panelId}
@@ -54,12 +54,12 @@ function AccordionItem({
           e.preventDefault();
           onToggle();
         }}
-        className="w-full list-none text-left flex items-center justify-between gap-3 cursor-pointer font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-sky-500"
+        className="flex w-full cursor-pointer list-none items-center justify-between gap-3 text-left font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
       >
         <strong>{question}</strong>
         <svg
           aria-hidden="true"
-          className={`ml-2 h-5 w-5 transform transition-transform duration-200 ${open ? "rotate-180" : "rotate-0"}`}
+          className={`ml-2 size-5 transform transition-transform duration-200 ${open ? "rotate-180" : "rotate-0"}`}
           viewBox="0 0 20 20"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"

@@ -608,9 +608,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         <div className="flex flex-col lg:flex-row">
-          <div className="w-full lg:w-2/3 prose prose-lg max-w-none wrap-break-word blog-content">
+          <div className="blog-content prose prose-lg w-full max-w-none wrap-break-word lg:w-2/3">
             <p>
               In addition to work published on this site, I also write for magazines and external
               platforms. This page brings together a selection of travel writing that has appeared
@@ -633,7 +633,7 @@ const Page = async () => {
                 Portuguese colonial plantations
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Adventure.com</em> · November 2026 · Published feature
               </p>
 
@@ -655,7 +655,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of <em>Adventure.com</em>.
               </p>
             </article>
@@ -665,7 +665,7 @@ const Page = async () => {
                 10 Ways You're Planning Your African Safari All Wrong
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Fodor's Travel</em> · 2026 · Featured contribution
               </p>
 
@@ -687,7 +687,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of <em>Fodor&apos;s Travel</em>.
               </p>
             </article>
@@ -697,7 +697,7 @@ const Page = async () => {
                 Libya Adventure: The Awakening of Leptis Magna
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Lupine Travel</em> · August 2026 · Published feature
               </p>
 
@@ -718,7 +718,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of <em>Lupine Travel</em>.
               </p>
             </article>
@@ -728,7 +728,7 @@ const Page = async () => {
                 Afghanistan Adventure: Dust, Mountains and Buzkashi
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Lupine Travel</em> · July 2026 · Published feature
               </p>
 
@@ -750,7 +750,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of <em>Lupine Travel</em>.
               </p>
             </article>
@@ -762,7 +762,7 @@ const Page = async () => {
                 Literary escapes: your favourite trips inspired by books
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>The Guardian</em> · July 2026 · Featured contribution
               </p>
 
@@ -784,7 +784,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of{" "}
                 <em>Guardian News &amp; Media Limited</em>.
               </p>
@@ -795,7 +795,7 @@ const Page = async () => {
                 Readers&apos; favourite beach bars in Europe
               </h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>The Guardian</em> · May 2026 · Featured contribution
               </p>
 
@@ -816,7 +816,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication remains the copyright of{" "}
                 <em>Guardian News &amp; Media Limited</em>.
               </p>
@@ -827,7 +827,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">The Kindness of Strangers</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 Published by <em>Bradt Guides</em> · Travel anthology
               </p>
 
@@ -852,7 +852,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 This work appears as part of a commercially published anthology. All rights are
                 retained by the publisher and respective authors.
               </p>
@@ -863,7 +863,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">Chasing the Aurora</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>easyJet Traveller Magazine</em> · December 2026 · Commissioned feature
               </p>
 
@@ -885,7 +885,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication and layout remain the copyright of{" "}
                 <em>easyJet Traveller Magazine</em>. The PDF excerpt is shared for portfolio
                 purposes. The blog version is an adapted author’s cut.
@@ -895,7 +895,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">Warm pastry, cold rain and empty pews</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Globe Magazine</em> · Autumn 2026 · Commissioned feature
               </p>
 
@@ -916,7 +916,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication and layout remain the copyright of <em>Globe Magazine</em>.
                 The PDF excerpt is shared for portfolio purposes. The blog version is an adapted
                 author’s cut.
@@ -926,7 +926,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">Buzkashi: the rules of the game</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Globe Magazine</em> · Summer 2026 · Commissioned feature
               </p>
 
@@ -948,7 +948,7 @@ const Page = async () => {
                 </a>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication and layout remain the copyright of <em>Globe Magazine</em>.
                 The PDF excerpt is shared for portfolio purposes. The blog version is an adapted
                 author’s cut.
@@ -958,7 +958,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">The Awakening of Leptis Magna</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Globe Magazine</em> · Spring 2026 · Commissioned feature
               </p>
 
@@ -987,7 +987,7 @@ const Page = async () => {
                 </Link>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication and layout remain the copyright of <em>Globe Magazine</em>.
                 The PDF excerpt is shared for portfolio purposes. The blog version is an adapted
                 author’s cut.
@@ -997,7 +997,7 @@ const Page = async () => {
             <article className="mb-10">
               <h3 className="text-xl font-semibold">Eating My Way Around Nice</h3>
 
-              <p className="text-sm text-gray-600 mt-1">
+              <p className="mt-1 text-sm text-gray-600">
                 <em>Globe Magazine</em> · Winter 2025 · Commissioned feature
               </p>
 
@@ -1025,14 +1025,14 @@ const Page = async () => {
                 </Link>
               </p>
 
-              <p className="text-xs text-gray-500 mt-2">
+              <p className="mt-2 text-xs text-gray-500">
                 © Original publication and layout remain the copyright of <em>Globe Magazine</em>.
                 The PDF excerpt is shared for portfolio purposes. The blog version is an adapted
                 author’s cut.
               </p>
             </article>
           </div>
-          <div className="w-full lg:w-1/3 pt-8 lg:pt-0 lg:pl-8">
+          <div className="w-full pt-8 lg:w-1/3 lg:pt-0 lg:pl-8">
             <FigureImage
               src="/images/james-merriman-afghanistan.jpg"
               alt="James Merriman in Afghanistan, near Mazar-e-Sharif"

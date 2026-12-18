@@ -33,7 +33,7 @@ export function FigureImage({
         style={{ aspectRatio: `${width} / ${height}` }}
       >
         {!loaded && (
-          <div className="absolute inset-0 bg-gray-200 animate-pulse motion-reduce:animate-none" />
+          <div className="absolute inset-0 animate-pulse bg-gray-200 motion-reduce:animate-none" />
         )}
 
         <Image
@@ -53,7 +53,7 @@ export function FigureImage({
       </div>
 
       {caption && (
-        <figcaption className="mt-2 text-sm text-gray-500 text-center">{caption}</figcaption>
+        <figcaption className="mt-2 text-center text-sm text-gray-500">{caption}</figcaption>
       )}
     </figure>
   );

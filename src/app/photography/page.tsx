@@ -172,9 +172,9 @@ const Page = async () => {
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main">
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main">
         {/* ✅ Intro content (SEO boost) */}
-        <article className="prose prose-lg max-w-none mb-10">
+        <article className="prose prose-lg mb-10 max-w-none">
           <p>
             This page presents a curated selection of my documentary and travel photography,
             produced alongside long‑form writing from remote and often overlooked regions. The
@@ -194,7 +194,7 @@ const Page = async () => {
 
         {/* ✅ Licencing CTA */}
         <section
-          className="mt-16 p-10 bg-gray-100 rounded-xl text-center"
+          className="mt-16 rounded-xl bg-gray-100 p-10 text-center"
           aria-labelledby="licencing-heading"
         >
           <h2 id="licencing-heading" className="font-semibold">
@@ -208,7 +208,7 @@ const Page = async () => {
 
           <Link
             href="/licencing"
-            className="inline-block mt-6 px-6 py-3 bg-black text-white rounded"
+            className="mt-6 inline-block rounded bg-black px-6 py-3 text-white"
           >
             Enquire About Licencing
           </Link>

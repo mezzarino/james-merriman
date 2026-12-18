@@ -13,55 +13,55 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // ✅ Core pages
     {
       url: config.baseUrl,
-      lastModified: new Date("2026-10-05"),
+      lastModified: new Date("2026-12-18"),
       priority: 1.0,
     },
 
     {
       url: "https://stories.jamesmerriman.co.uk/",
-      lastModified: new Date("2026-08-06"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.6,
     },
 
     {
       url: "https://stories.jamesmerriman.co.uk/afghanistan-anxious-explorer",
-      lastModified: new Date("2026-08-24"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.7,
     },
 
     {
       url: urlJoin(config.baseUrl, "publications"),
-      lastModified: new Date("2026-10-05"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "talks-presentations"),
-      lastModified: new Date("2026-10-05"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "photography"),
-      lastModified: new Date("2026-08-15"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "about"),
-      lastModified: new Date("2026-08-15"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "credentials"),
-      lastModified: new Date("2026-08-11"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "contact"),
-      lastModified: new Date("2026-08-11"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.8,
     },
     {
       url: urlJoin(config.baseUrl, "category"),
-      lastModified: new Date("2026-08-11"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.6,
     },
 
@@ -75,28 +75,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // ✅ Tags
     ...tagsResult.tags.map((tag) => ({
       url: urlJoin(config.baseUrl, "category", tag.name),
-      lastModified: new Date("2026-08-11"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.5,
     })),
 
     {
       url: urlJoin(config.baseUrl, "privacy-policy"),
-      lastModified: new Date("2026-08-06"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.4,
     },
     {
       url: urlJoin(config.baseUrl, "accessibility"),
-      lastModified: new Date("2026-08-06"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.4,
     },
     {
       url: urlJoin(config.baseUrl, "licencing"),
-      lastModified: new Date("2026-08-15"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.4,
     },
     {
       url: urlJoin(config.baseUrl, "commissions"),
-      lastModified: new Date("2026-08-11"),
+      lastModified: new Date("2026-12-18"),
       priority: 0.4,
     },
   ];

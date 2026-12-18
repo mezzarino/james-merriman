@@ -78,7 +78,8 @@ export default [
       ...ts.configs.recommended.rules,
 
       // ✅ Tailwind
-      ...tailwind.configs["flat/recommended"].rules,
+      ...tailwind.configs.recommended.rules,
+      "tailwindcss/no-custom-classname": "off",
 
       // ✅ Prettier
       "prettier/prettier": "error",
@@ -175,6 +176,9 @@ export default [
 
     settings: {
       react: { version: "detect" },
+      tailwindcss: {
+        cssConfigPath: "./src/app/globals.css",
+      },
       // ✅ TS import resolver config
       "import/resolver": {
         typescript: {

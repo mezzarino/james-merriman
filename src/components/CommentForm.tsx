@@ -117,11 +117,11 @@ export function CommentForm({ slug, config, onSuccess }: CommentFormProps) {
 
   if (data?.success) {
     return (
-      <Alert className="bg-muted border-none">
+      <Alert className="border-none bg-muted">
         <AlertDescription className="space-y-2 text-center">
-          <Shield className="text-muted-foreground mx-auto h-10 w-10" />
+          <Shield className="mx-auto size-10 text-muted-foreground" />
           <div className="font-medium">Pending email verification</div>
-          <div className="text-muted-foreground m-auto max-w-lg text-balance text-sm">
+          <div className="m-auto max-w-lg text-sm text-balance text-muted-foreground">
             Thanks for your comment! Please check your email to verify and post your comment.
           </div>
         </AlertDescription>

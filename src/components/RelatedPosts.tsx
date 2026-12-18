@@ -14,7 +14,7 @@ export function RelatedPosts({ posts }: { posts: GetRelatedPostsResult["posts"] 
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-4">
         {posts.slice(0, 4).map((post) => (
-          <article key={post.id} className="bg-muted overflow-hidden rounded-lg group">
+          <article key={post.id} className="group overflow-hidden rounded-lg bg-muted">
             <Link href={`/post/${post.slug}`} className="block">
               <AspectRatio ratio={16 / 9}>
                 <Image
@@ -27,20 +27,19 @@ export function RelatedPosts({ posts }: { posts: GetRelatedPostsResult["posts"] 
                   placeholder="blur"
                   blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODQwIiBoZWlnaHQ9IjYzMCIgZmlsbD0iI2VlZWVlZSIvPg=="
                   className="
-                  h-full w-full object-cover object-center
-                  transition-transform duration-300
-                  group-hover:scale-105
+                  size-full object-cover object-center transition-transform
+                  duration-300 group-hover:scale-105
                   motion-reduce:transform-none
                   motion-reduce:transition-none
                 "
                 />
               </AspectRatio>
 
-              <div className="prose prose-sm dark:prose-invert p-4">
+              <div className="prose prose-sm p-4 dark:prose-invert">
                 <h3 className="line-clamp-2">{post.title}</h3>
                 <p className="line-clamp-3">{post.description}</p>
 
-                <span className="font-semibold inline-block mt-2">Read full story</span>
+                <span className="mt-2 inline-block font-semibold">Read full story</span>
               </div>
             </Link>
           </article>

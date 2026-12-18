@@ -20,7 +20,7 @@ export default function LayoutWrapper({
         <>
           <a
             href="#main"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 bg-white text-black px-4 py-2 rounded shadow-sm"
+            className="sr-only z-50 rounded bg-white px-4 py-2 text-black shadow-sm focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
           >
             Skip to main content
           </a>

@@ -14,11 +14,11 @@ export const Footer = () => {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="container mx-auto my-8 max-w-6xl px-4 border-t border-border/50">
+    <footer className="container mx-auto my-8 max-w-6xl border-t border-border/50 px-4">
       {/* ✅ Logo */}
-      <div className="mx-auto pt-8 mb-6 flex justify-center">
+      <div className="mx-auto mb-6 flex justify-center pt-8">
         <Link href="/" aria-label="James Merriman home">
-          <div className="relative w-35 aspect-18/10">
+          <div className="relative aspect-18/10 w-35">
             <Image
               src="/james-merriman-travel-writer-logo-grey.png"
               alt="James Merriman – Travel Writer"
@@ -31,24 +31,24 @@ export const Footer = () => {
       </div>
 
       {/* ✅ Trust / context */}
-      <p className="mb-6 text-sm text-muted-foreground text-center">
+      <p className="mb-6 text-center text-sm text-muted-foreground">
         James Merriman is an award-winning British &amp; Irish travel writer and photographer
         documenting culture, history and remote places worldwide.
       </p>
 
       {/* ✅ Social links */}
-      <div className="flex justify-center mb-6">
+      <div className="mb-6 flex justify-center">
         <SocialLinks />
       </div>
 
       {/* ✅ Footer navigation */}
       <nav aria-label="Footer navigation" className="mb-8">
-        <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm md:text-base text-muted-foreground">
+        <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-muted-foreground md:text-base">
           {MAIN_NAV.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
-                className="hover:text-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                className="hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-hidden"
               >
                 {item.label}
               </Link>
@@ -61,7 +61,7 @@ export const Footer = () => {
       <div className="border-t border-border/50 pt-4" />
 
       {/* ✅ Bottom row */}
-      <div className="flex flex-col items-center gap-4 text-xs text-muted-foreground sm:flex-row sm:justify-between sm:items-center">
+      <div className="flex flex-col items-center gap-4 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
         <ul className="flex flex-wrap justify-center gap-4 sm:justify-start">
           <li>
             <Link href="/privacy-policy" className="hover:text-foreground">
@@ -88,7 +88,7 @@ export const Footer = () => {
         <div className="flex items-center gap-3">
           <Button asChild variant="ghost" size="icon">
             <Link href="/rss" aria-label="RSS feed">
-              <Rss className="h-4 w-4" />
+              <Rss className="size-4" />
             </Link>
           </Button>
 
@@ -99,11 +99,11 @@ export const Footer = () => {
       </div>
 
       {/* ✅ Divider */}
-      <div className="border-t border-border/50 mt-4 pt-6" />
+      <div className="mt-4 border-t border-border/50 pt-6" />
 
       {/* ✅ Trademark notice */}
       <div className="mt-0">
-        <p className="text-xs text-muted-foreground text-center">
+        <p className="text-center text-xs text-muted-foreground">
           The James Merriman® logo is a registered trademark. Registration number: UK00004378500.
         </p>
       </div>
@@ -119,14 +119,14 @@ export const Footer = () => {
               rel="noopener noreferrer"
               aria-label="View the ProudlyHuman™ verification certificate for James Merriman"
             >
-              <div className="relative w-24 h-20">
+              <div className="relative h-20 w-24">
                 <Image
                   src="/images/creditation-logos/proudly-human-logo.png"
                   alt="My writing and photography has been independently verified as human-origin by ProudlyHuman™"
                   fill
                   sizes="96px"
                   loading="lazy"
-                  className="object-contain opacity-90 sm:opacity-95 hover:opacity-100 transition-opacity"
+                  className="object-contain opacity-90 transition-opacity hover:opacity-100 sm:opacity-95"
                 />
               </div>
             </a>
@@ -138,14 +138,14 @@ export const Footer = () => {
               rel="noopener noreferrer"
               aria-label="Find out more about James Merriman's role as a One Planet Journey - Deep Travel Ambassador"
             >
-              <div className="relative w-22 h-22">
+              <div className="relative size-22">
                 <Image
                   src="/images/creditation-logos/opj-ambassador-logo.png"
                   alt="One Planet Journey - Deep Travel Ambassador logo"
                   fill
                   sizes="88px"
                   loading="lazy"
-                  className="object-contain opacity-90 sm:opacity-95 hover:opacity-100 transition-opacity"
+                  className="object-contain opacity-90 transition-opacity hover:opacity-100 sm:opacity-95"
                 />
               </div>
             </a>
@@ -157,14 +157,14 @@ export const Footer = () => {
               rel="noopener noreferrer"
               aria-label="View The Chartered Institute of Journalists website"
             >
-              <div className="relative w-22 h-28">
+              <div className="relative h-28 w-22">
                 <Image
                   src="/images/creditation-logos/cioj-logo.png"
                   alt="The Chartered Institute of Journalists logo"
                   fill
                   sizes="88px"
                   loading="lazy"
-                  className="object-contain opacity-90 sm:opacity-95 hover:opacity-100 transition-opacity"
+                  className="object-contain opacity-90 transition-opacity hover:opacity-100 sm:opacity-95"
                 />
               </div>
             </a>

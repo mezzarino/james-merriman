@@ -136,7 +136,7 @@ export const BlogContent = ({
                 loading="lazy"
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
-                className="data-youtube-video absolute inset-0 w-full h-full"
+                className="data-youtube-video absolute inset-0 size-full"
               />
             ) as unknown as Element;
           }
@@ -161,11 +161,11 @@ export const BlogContent = ({
                    840px"
                   placeholder="blur"
                   blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODQwIiBoZWlnaHQ9IjYzMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODQwIiBoZWlnaHQ9IjYzMCIgZmlsbD0iI2VlZWVlZSIvPjwvc3ZnPg=="
-                  className="rounded-lg mx-auto"
+                  className="mx-auto rounded-lg"
                   priority={isFirstImage}
                 />
                 {alt && (
-                  <figcaption className="mt-2 text-sm text-gray-500 text-center">{alt}</figcaption>
+                  <figcaption className="mt-2 text-center text-sm text-gray-500">{alt}</figcaption>
                 )}
               </figure>
             ) as unknown as Element;
@@ -193,10 +193,10 @@ export const BlogContent = ({
         ]}
       />
 
-      <main className="container mx-auto mt-8 px-4 max-w-6xl" id="main" tabIndex={-1}>
+      <main className="container mx-auto mt-8 max-w-6xl px-4" id="main" tabIndex={-1}>
         {/* Meta header */}
-        <div className="border-b border-border/50 pb-4 mb-6">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+        <div className="mb-6 border-b border-border/50 pb-4">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
             <div className="flex items-center gap-2 leading-none">
               {author.image && (
                 <Image
@@ -207,12 +207,12 @@ export const BlogContent = ({
                   className="rounded-full"
                 />
               )}
-              <div className="font-medium leading-none">
+              <div className="leading-none font-medium">
                 <Link href="/about">{author.name}</Link>
               </div>
             </div>
 
-            <div className="text-sm text-muted-foreground leading-none sm:leading-normal">
+            <div className="text-sm leading-none text-muted-foreground sm:leading-normal">
               <span>Published on {publishedAt ? formatFullDate(publishedAt) : "N/A"}</span>
               <span className="mx-2">|</span>
               <span>{readingTime}</span>
@@ -222,7 +222,7 @@ export const BlogContent = ({
 
         <div className="flex flex-col lg:flex-row">
           {/* Main content */}
-          <div className="w-full lg:w-3/4 prose prose-lg max-w-none my-6 wrap-break-word blog-content">
+          <div className="blog-content my-6 prose prose-lg w-full max-w-none wrap-break-word lg:w-3/4">
             {parsedContent}
 
             {/* ✅ Critical reception */}
@@ -235,7 +235,7 @@ export const BlogContent = ({
                 {reviews.map((review, index) => (
                   <blockquote key={index} className="mt-4 border-l-2 pl-4 text-sm">
                     <p>{review.reviewText}</p>
-                    <footer className="mt-2 text-xs not-italic text-muted-foreground">
+                    <footer className="mt-2 text-xs text-muted-foreground not-italic">
                       — {review.reviewName}
                       {review.reviewJobTitle && `, ${review.reviewJobTitle}`}
                     </footer>
