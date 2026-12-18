@@ -1,5 +1,18 @@
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+const { useLinkStatusMock } = vi.hoisted(() => ({
+  useLinkStatusMock: vi.fn(),
+}));
+
+vi.mock("next/link", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("next/link")>();
+
+  return {
+    ...actual,
+    useLinkStatus: useLinkStatusMock,
+  };
+});
 
 vi.mock("next/navigation", () => ({
   usePathname: () => "/publications",
@@ -9,6 +22,10 @@ import { PrimaryNav } from "./PrimaryNav";
 
 afterEach(() => {
   vi.restoreAllMocks();
+});
+
+beforeEach(() => {
+  useLinkStatusMock.mockReturnValue({ pending: false });
 });
 
 describe("PrimaryNav", () => {
@@ -28,8 +45,22 @@ describe("PrimaryNav", () => {
     for (const link of links) {
       const indicator = link.querySelector('[aria-hidden="true"]');
 
-      expect(indicator).toHaveClass("size-1.5", "opacity-0", "delay-150");
+      expect(indicator).toHaveClass("size-3", "opacity-0", "delay-150", "border-r-transparent");
+      expect(indicator).not.toHaveClass("animate-spin");
     }
+  });
+
+  it("spins the link indicator while navigation is pending", () => {
+    useLinkStatusMock.mockReturnValue({ pending: true });
+
+    render(<PrimaryNav />);
+
+    const desktopNav = screen.getByRole("navigation", { name: "Primary navigation" });
+    const indicator = within(desktopNav)
+      .getByRole("link", { name: /home/i })
+      .querySelector('[aria-hidden="true"]');
+
+    expect(indicator).toHaveClass("animate-spin", "opacity-70", "motion-reduce:animate-none");
   });
 
   it("opens and closes the mobile navigation drawer using a native dialog", async () => {
