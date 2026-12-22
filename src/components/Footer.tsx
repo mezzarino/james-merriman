@@ -4,6 +4,7 @@ import { Rss } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
+import { LinkPendingIndicator } from "@/components/navigation/LinkPendingIndicator";
 import { config } from "@/config";
 import { MAIN_NAV } from "@/lib/navigation";
 
@@ -51,6 +52,7 @@ export const Footer = () => {
                 className="hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-hidden"
               >
                 {item.label}
+                <LinkPendingIndicator />
               </Link>
             </li>
           ))}
